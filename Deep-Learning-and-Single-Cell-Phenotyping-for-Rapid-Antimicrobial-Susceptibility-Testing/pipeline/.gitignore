@@ -1,0 +1,25 @@
+# Pipeline specific gitignore
+
+# Build artifacts
+common/*.o
+common/*.a
+common/*.so
+pycocotools/*.c
+pycocotools/*.so
+pycocotools/build/
+pycocotools/dist/
+pycocotools/*.egg-info/
+
+# Compiled Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.tmp
+*.bak
+
+# Keep source files
+!common/maskApi.c
+!common/gason.cpp
+!pycocotools/_mask.c

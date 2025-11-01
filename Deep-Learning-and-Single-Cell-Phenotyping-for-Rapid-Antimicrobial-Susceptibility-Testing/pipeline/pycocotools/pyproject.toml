@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=40.0", "wheel", "Cython>=0.29.0", "numpy>=1.18.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pycocotools-amr"
+version = "2.0.2025"
+description = "Official APIs for the MS-COCO dataset - Updated for 2025 AMR Project"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "BSD-2-Clause"}
+authors = [
+    {name = "Piotr Dollar", email = "pdollar@fb.com"},
+    {name = "Tsung-Yi Lin", email = "tylin@fb.com"},
+]
+maintainers = [
+    {name = "AMR Project Team"},
+]
+keywords = ["COCO", "dataset", "computer vision", "object detection", "segmentation"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: BSD License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = [
+    "matplotlib>=3.0.0",
+    "numpy>=1.18.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "Cython>=0.29.0",
+    "pytest>=6.0",
+    "flake8",
+    "black",
+]
+full = [
+    "scikit-image>=0.17.0",
+    "shapely>=1.7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/cocodataset/cocoapi"
+Documentation = "https://cocodataset.github.io/cocoapi/"
+Repository = "https://github.com/cocodataset/cocoapi.git"
+"Bug Reports" = "https://github.com/cocodataset/cocoapi/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pycocotools*"]
+
+[tool.black]
+line-length = 88
+target-version = ['py37']
+
+[tool.flake8]
+max-line-length = 88
+extend-ignore = ["E203", "W503"]
